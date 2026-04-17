@@ -10,5 +10,6 @@ public class FspConstants {
     public static final String REQUEST_NAME_TOKEN = "token";
     public static final String REQUEST_NAME_FILE_ARRAY = "fileArray";
     public static final String REQUEST_NAME_TOKEN_ARRAY = "tokenArray";
+    public static final String DEFAULT_PROVIDER_FILE_PATH = "http://ricci-fsp-svc:8087/file";
 
 }
